@@ -17,7 +17,7 @@
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Rammstein Fan Club Playa del Carmen — versión ligera sin videos: noticias, galería y registro de fans en un solo archivo; los 6 videos locales se ponen a mano en una carpeta videos/." />
 <link rel="icon" href="data:," />
-<title>Rammstein Fan Club Playa del Carmen — Ligero, sin videos</title>
+<title>Rammstein Fan Club Playa del Carmen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -369,6 +369,14 @@
     .gate-btn{background:#e02020;color:#fff;border:0;border-radius:999px;padding:16px 44px;font-family:"Oswald",sans-serif;font-size:1.25rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 30px rgba(224,32,32,.45)}
     .gate-btn:hover{background:#b81a1a}
     .gate-note{margin:16px 0 0;font-size:.875rem;color:var(--dim)}
+  /* ---------- Cuenta regresiva estreno en plataformas 11 dic 2026 ---------- */
+  .countdown{border:1px solid var(--border);background:linear-gradient(135deg,#211c17,#14110e 55%,#1a1611);border-radius:12px;padding:22px 20px;margin-bottom:20px;text-align:center}
+  .countdown h3{font-family:"Oswald",sans-serif;margin:8px 0 0;font-size:1.5rem;font-weight:600;line-height:1.3}
+  .countdown p{margin:8px 0 0;line-height:1.6;color:var(--dim)}
+  .cd-grid{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0 4px}
+  .cd-box{min-width:78px;border:1px solid var(--border);border-radius:10px;padding:10px 8px;background:var(--surface2)}
+  .cd-box b{display:block;font-family:"Oswald",sans-serif;font-size:2rem;line-height:1;color:var(--flame)}
+  .cd-box span{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
 
     /* ---------- Barra de música de fondo ---------- */
     body{padding-bottom:100px}
@@ -443,7 +451,30 @@
       <h2>Noticias</h2>
       <div class="bar"></div>
     </div>
+    <div class="countdown" id="countdown">
+      <p class="kicker">Lanzamiento en plataformas</p>
+      <h3>«Rammstein: Live in Mexico City» llega en digital</h3>
+      <div class="cd-grid">
+        <div class="cd-box"><b id="cd-d">–</b><span>Días</span></div>
+        <div class="cd-box"><b id="cd-h">–</b><span>Horas</span></div>
+        <div class="cd-box"><b id="cd-m">–</b><span>Minutos</span></div>
+        <div class="cd-box"><b id="cd-s">–</b><span>Segundos</span></div>
+      </div>
+      <p id="cd-msg">Faltan pocos días para ver «Live in Mexico City» en Prime Video y Apple TV.</p>
+    </div>
     <div class="news-grid">
+      <article class="ncard">
+        <div class="meta"><span class="etag">Digital</span><time datetime="2026-12-11">11 de diciembre de 2026</time></div>
+        <h3>«Live in Mexico City» llega en digital: Prime Video y Apple TV el 11 de diciembre</h3>
+        <p>Rammstein anunció que la película-concierto «Live in Mexico City» estará disponible para descarga digital en Prime Video y Apple TV a partir del viernes 11 de diciembre, y ya se puede pre-ordenar. Después de su paso por más de 1,400 cines en 46 países, el concierto del Foro Sol llega a casa.</p>
+        <a class="src" href="https://entertainmentsg.com/rammstein-lanzara-su-filme-live-in-mexico-city-en-digital/" target="_blank" rel="noopener">Fuente: Entertainment SG →</a>
+      </article>
+      <article class="ncard">
+        <div class="meta"><span class="etag">Lanzamiento</span><time datetime="2026-12-04">4 de diciembre de 2026</time></div>
+        <h3>«Te quiero puta!» sale en vinilo de 7 pulgadas el 4 de diciembre</h3>
+        <p>La banda publicará el sencillo «Te quiero puta!», extraído de los conciertos del Foro Sol, en vinilo de 7 pulgadas a partir del viernes 4 de diciembre. Es uno de los momentos más recordados de esas noches en la Ciudad de México.</p>
+        <a class="src" href="https://entertainmentsg.com/rammstein-lanzara-su-filme-live-in-mexico-city-en-digital/" target="_blank" rel="noopener">Fuente: Entertainment SG →</a>
+      </article>
       <article class="ncard">
         <div class="meta"><span class="etag">Cine · Japón</span><time datetime="2026-12-01">1 de diciembre de 2026</time></div>
         <h3>«Live in Mexico City» vuelve a Japón: función extra el 1 de diciembre</h3>
@@ -461,6 +492,12 @@
         <h3>«Du Hast», quinto adelanto de Live in Mexico City</h3>
         <p>Rammstein estrena el video oficial de «Du Hast» grabado en el Foro Sol, el jueves 19 de noviembre a las 11:00 a. m. (hora de Colombia). Es el quinto adelanto de la película tras «Armee der Tristen», «Sonne», «Deutschland» y «Engel». El video se estrena en el canal oficial de Rammstein en YouTube.</p>
         <a class="src" href="https://www.rammstein.com.co/en/live-in-mexico-city/" target="_blank" rel="noopener">Fuente: Rammstein Colombia →</a>
+      </article>
+      <article class="ncard">
+        <div class="meta"><span class="etag">Entrevista</span><time datetime="2026-11-19">19 de noviembre de 2026</time></div>
+        <h3>Flake: seguiremos con Rammstein «hasta que físicamente no podamos más»</h3>
+        <p>El teclista Christian «Flake» Lorenz dijo al periódico Morgenpost que, pese al desgaste físico de sus espectáculos, la banda seguirá ofreciéndolos mientras sea posible: «Seguiremos con Rammstein hasta que físicamente no podamos más. ¡Incluso aunque tengamos que llevar a un médico de gira!».</p>
+        <a class="src" href="https://mariskalrock.com/actualidad/el-futuro-de-rammstein-segun-su-teclista-flake-incluso-aunque-tengamos-que-llevar-a-un-medico-de-gira/" target="_blank" rel="noopener">Fuente: MariskalRock →</a>
       </article>
       <article class="ncard">
         <div class="meta"><span class="etag">Cine · México</span><time datetime="2026-11-12">12 de noviembre de 2026</time></div>
@@ -1194,6 +1231,30 @@
   });
 
 
+
+  /* ---------- Cuenta regresiva: estreno en plataformas 11 dic 2026, 00:00 hora de Cancún ---------- */
+  (function(){
+    var target = new Date("2026-12-11T00:00:00-05:00").getTime();
+    var dEl = document.getElementById("cd-d"), hEl = document.getElementById("cd-h"),
+        mEl = document.getElementById("cd-m"), sEl = document.getElementById("cd-s"),
+        msgEl = document.getElementById("cd-msg");
+    if (!dEl || !hEl || !mEl || !sEl) return;
+    function pad(n){ return (n < 10 ? "0" : "") + n; }
+    function tick(){
+      var diff = target - Date.now();
+      if (diff <= 0) {
+        dEl.textContent = "0"; hEl.textContent = "00"; mEl.textContent = "00"; sEl.textContent = "00";
+        if (msgEl) msgEl.textContent = "¡Ya está disponible! «Rammstein: Live in Mexico City» ya se puede ver en Prime Video y Apple TV.";
+        return;
+      }
+      dEl.textContent = Math.floor(diff / 86400000);
+      hEl.textContent = pad(Math.floor(diff / 3600000) % 24);
+      mEl.textContent = pad(Math.floor(diff / 60000) % 60);
+      sEl.textContent = pad(Math.floor(diff / 1000) % 60);
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
 
   renderWall();
   cargarMiembrosDesdeSheets();
